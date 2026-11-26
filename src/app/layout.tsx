@@ -1,10 +1,13 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import "./globals.css";
-import { SiteShell } from "@/components/shell/site-shell";
 import type React from "react";
-import { seo } from "@/data/seo";
+
 import { SiteJsonLd } from "@/components/seo/site-jsonld";
+import { SiteShell } from "@/components/shell/site-shell";
+import { seo } from "@/data/seo";
+import { defaultRobotsMetadata, getMetadataBase } from "@/lib/seo";
+
+import "./globals.css";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -19,36 +22,26 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://lawchan.in"),
+  metadataBase: getMetadataBase(),
   title: {
     default: seo.pages["/"].title,
     template: "%s",
   },
   description: seo.pages["/"].description,
-  keywords: [...seo.keywords],
-  alternates: { canonical: seo.siteUrl },
   openGraph: {
-    title: seo.pages["/"].title,
-    description: seo.pages["/"].description,
-    url: seo.siteUrl,
-    siteName: "lawchan.in",
+    siteName: seo.siteName,
     locale: seo.locale,
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: seo.pages["/"].title,
-    description: seo.pages["/"].description,
   },
   manifest: "/manifest.webmanifest",
   icons: {
     icon: [{ url: "/icon" }],
     apple: [{ url: "/apple-icon" }],
   },
-  robots: {
-    index: true,
-    follow: true,
-  },
+  robots: defaultRobotsMetadata,
 };
 
 export default function RootLayout({

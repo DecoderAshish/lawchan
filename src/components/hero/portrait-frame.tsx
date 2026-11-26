@@ -1,23 +1,24 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import Image from "next/image";
 import { useState } from "react";
 
 export function PortraitFrame({
   initials = "LP",
   src,
-  alt = "Portrait",
+  alt = "Portrait of Lawchan Prakash Karmali, Social Media Manager",
 }: {
   initials?: string;
   src?: string;
   alt?: string;
 }) {
   const [failed, setFailed] = useState(false);
+  const reduceMotion = useReducedMotion();
 
   return (
     <motion.div
-      whileHover={{ y: -6 }}
+      whileHover={reduceMotion ? undefined : { y: -6 }}
       transition={{ type: "spring", stiffness: 300, damping: 24 }}
       className="relative mx-auto aspect-[4/5] w-full max-w-[420px]"
     >
@@ -26,8 +27,12 @@ export function PortraitFrame({
 
       <motion.div
         className="absolute inset-6 rounded-[26px] border border-white/55 bg-[linear-gradient(135deg,rgba(255,255,255,0.65),rgba(255,255,255,0.35))] shadow-[0_18px_60px_rgba(2,8,23,0.12)]"
-        animate={{ rotate: [0, 1.2, 0] }}
-        transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
+        animate={reduceMotion ? undefined : { rotate: [0, 1.2, 0] }}
+        transition={
+          reduceMotion
+            ? { duration: 0 }
+            : { duration: 8, repeat: Infinity, ease: "easeInOut" }
+        }
       />
 
       <div className="absolute inset-10 overflow-hidden rounded-[22px] bg-[radial-gradient(circle_at_30%_30%,rgba(37,99,235,0.12),rgba(255,255,255,0.65))]">
@@ -51,16 +56,24 @@ export function PortraitFrame({
       </div>
 
       <motion.div
-        aria-hidden
-        className="absolute -inset-10 rounded-[44px] border border-white/40"
-        animate={{ rotate: 360 }}
-        transition={{ duration: 24, repeat: Infinity, ease: "linear" }}
+        aria-hidden="true"
+        className="pointer-events-none absolute -inset-10 rounded-[44px] border border-white/40"
+        animate={reduceMotion ? undefined : { rotate: 360 }}
+        transition={
+          reduceMotion
+            ? { duration: 0 }
+            : { duration: 24, repeat: Infinity, ease: "linear" }
+        }
       />
       <motion.div
-        aria-hidden
-        className="absolute -inset-16 rounded-[56px] border border-white/30"
-        animate={{ rotate: -360 }}
-        transition={{ duration: 36, repeat: Infinity, ease: "linear" }}
+        aria-hidden="true"
+        className="pointer-events-none absolute -inset-16 rounded-[56px] border border-white/30"
+        animate={reduceMotion ? undefined : { rotate: -360 }}
+        transition={
+          reduceMotion
+            ? { duration: 0 }
+            : { duration: 36, repeat: Infinity, ease: "linear" }
+        }
       />
     </motion.div>
   );

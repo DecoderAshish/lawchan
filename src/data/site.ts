@@ -2,26 +2,39 @@ import {
   BarChart3,
   Camera,
   Clapperboard,
-  Mail,
   Link2,
+  Mail,
   Megaphone,
   MessageCircle,
 } from "lucide-react";
 
 export const site = {
   name: "Lawchan Prakash Karmali",
-  domain: "lawchan.in",
+  shortName: "Lawchan",
+  domain: "lawchan.vercel.app",
   title: "Social Media Manager",
-  location: "India",
-  tagline: "Helping Brands Grow Through Content, Creativity & Strategy.",
+  location: "Ranchi, Jharkhand, India",
+  education: {
+    degree: "B.Sc. in Mathematics",
+    year: "2024",
+    institution: "Ramgarh College",
+    location: "Ramgarh, Jharkhand",
+  },
+  languages: [
+    { name: "Hindi", level: "Native" },
+    { name: "English", level: "Proficient (C2)" },
+  ],
+  tagline: "Lawchan Prakash Karmali — Social Media Manager",
   description:
-    "Results-driven Social Media Manager helping brands scale through strategic storytelling, short-form video, social media growth, analytics, and performance-driven content.",
+    "Around 2 years of practical experience in social media management, content strategy, short-form video editing, and performance reporting across fintech and media.",
   ctas: {
-    primary: { label: "View Portfolio", href: "/portfolio" },
-    secondary: { label: "Download Resume", href: "/resume" },
+    primary: { label: "View Case Studies", href: "/case-studies" },
+    secondary: { label: "View Résumé", href: "/resume" },
   },
   contact: {
     email: "lawchankarmali13@gmail.com",
+    phoneDisplay: "+91 62012 70717",
+    phoneRaw: "+916201270717",
     linkedin: "https://www.linkedin.com/in/lawchankarmali/",
     instagram: "https://www.instagram.com/lawchan_____01/",
     whatsapp: "https://wa.me/916201270717",
@@ -33,7 +46,7 @@ export const site = {
     { label: "Case Studies", href: "/case-studies" },
     { label: "Portfolio", href: "/portfolio" },
     { label: "Services", href: "/services" },
-    { label: "Resume", href: "/resume" },
+    { label: "Résumé", href: "/resume" },
     { label: "Contact", href: "/contact" },
   ],
   socials: [
@@ -43,8 +56,42 @@ export const site = {
     { label: "WhatsApp", href: "https://wa.me/916201270717", icon: MessageCircle },
   ],
   heroIcons: [
-    { label: "Analytics", icon: BarChart3 },
-    { label: "Content", icon: Megaphone },
-    { label: "Video", icon: Clapperboard },
+    { label: "Reporting", icon: BarChart3 },
+    { label: "Strategy", icon: Megaphone },
+    { label: "Short-Form Video", icon: Clapperboard },
   ],
 } as const;
+
+export type SkillGroup = {
+  category: string;
+  items: string[];
+  note?: string;
+};
+
+export const skillsByType: SkillGroup[] = [
+  {
+    category: "Strategy & Execution",
+    items: [
+      "Content calendars",
+      "Social media optimization (SMO)",
+      "Campaign coordination",
+      "Brand messaging",
+      "Performance reporting",
+      "SEO foundations",
+    ],
+  },
+  {
+    category: "Platforms",
+    items: ["Instagram", "YouTube", "LinkedIn"],
+  },
+  {
+    category: "Production Tools",
+    items: ["Canva", "CapCut", "VN", "Photoshop"],
+    note: "Also actively building hands-on editing speed in Adobe Premiere Pro.",
+  },
+  {
+    category: "Digital Marketing Tools",
+    items: ["Meta Business Suite", "Meta Ads", "Google Ads"],
+    note: "Working familiarity and actively building hands-on proficiency alongside organic social execution.",
+  },
+];

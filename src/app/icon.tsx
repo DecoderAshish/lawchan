@@ -1,7 +1,5 @@
 import { ImageResponse } from "next/og";
 
-export const runtime = "edge";
-
 export const size = {
   width: 512,
   height: 512,
@@ -19,8 +17,9 @@ export default function Icon() {
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          background:
-            "radial-gradient(circle at 30% 25%, rgba(37,99,235,0.26), transparent 55%), radial-gradient(circle at 70% 70%, rgba(96,165,250,0.24), transparent 60%), #F8FAFC",
+          backgroundColor: "#F8FAFC",
+          backgroundImage:
+            "radial-gradient(circle at 30% 25%, rgba(37,99,235,0.26), transparent 55%), radial-gradient(circle at 70% 70%, rgba(96,165,250,0.24), transparent 60%)",
           color: "#0F172A",
           fontFamily:
             "ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif",

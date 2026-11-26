@@ -3,82 +3,86 @@ export type ExperienceItem = {
   role: string;
   duration: string;
   location: string;
+  industry: string;
   summary: string;
   responsibilities: string[];
-  achievements: string[];
-  skills: string[];
+  outcomes: string[];
+  platforms: string[];
   tools: string[];
   caseStudyHref: string;
-  highlight?: { label: string; value: string };
+  highlight?: { label: string; value: string; note?: string };
 };
 
 export const experience: ExperienceItem[] = [
   {
-    company: "Decoder Entity",
-    role: "Social Media Manager",
-    duration: "2024 — Present",
-    location: "India · Remote",
+    company: "The Trading Femme",
+    role: "Digital Content Creator",
+    duration: "Jun 2026–Sep 2026",
+    location: "Ranchi, Jharkhand, India · Remote",
+    industry: "Fintech / Trading Education",
     summary:
-      "Built a repeatable growth system across content strategy, short-form video, and performance reporting.",
+      "Led high-volume content creation and calendar execution across Instagram and YouTube, turning marketing campaign briefs into consistent short-form video and visual assets.",
     responsibilities: [
-      "Content strategy & weekly calendar planning",
-      "Short-form video editing and publishing workflows",
-      "Audience research, hooks, and retention optimization",
-      "Weekly analytics reporting with action items",
+      "Produced 60+ content assets per month across short-form videos, graphics, and campaign assets",
+      "Built and maintained content calendars for Instagram and YouTube aligned with brand voice",
+      "Collaborated with the marketing team to translate campaign briefs into ready-to-publish visual and video content",
     ],
-    achievements: [
-      "Built repeatable content systems across Instagram and LinkedIn",
-      "Led short-form video editing workflows for speed + consistency",
-      "Delivered weekly reporting with insights and recommendations",
+    outcomes: [
+      "Delivered 60+ monthly content assets across video, graphics, and campaign formats",
+      "Maintained consistent cross-platform publishing cadence on Instagram and YouTube",
     ],
-    skills: ["Instagram", "LinkedIn", "Content Strategy", "SEO", "SMO"],
-    tools: ["CapCut", "VN", "Canva", "Meta Insights"],
-    caseStudyHref: "/case-studies/decoder-entity",
-    highlight: { label: "Follower Growth", value: "180%" },
+    platforms: ["Instagram", "YouTube"],
+    tools: ["Canva", "CapCut", "VN", "Photoshop"],
+    caseStudyHref: "/case-studies/the-trading-femme",
+    highlight: { label: "Output Volume", value: "60+ / mo", note: "Content assets" },
   },
   {
     company: "Xane Funds",
     role: "Digital Operations Executive",
-    duration: "2023 — 2024",
-    location: "India · On-site",
+    duration: "May 2026–Sep 2026",
+    location: "Ranchi, Jharkhand, India · Hybrid",
+    industry: "Fintech / Proprietary Trading",
     summary:
-      "Owned reporting, campaign tracking, and brand communication workflows with a performance-first mindset.",
+      "Supported digital operations through performance metric tracking, consistent brand communications, and social media optimization across YouTube and Instagram.",
     responsibilities: [
-      "Performance analytics & campaign tracking",
-      "Operational coordination and reporting cadence",
-      "Brand communication across channels",
-      "Documentation and process improvements",
+      "Tracked reach, engagement, and follower growth to inform content and campaign decisions",
+      "Supported strategic brand communications across digital channels to keep tone and messaging consistent",
+      "Applied social media optimization (SMO) practices to improve content discoverability across Instagram and YouTube",
     ],
-    achievements: [
-      "Improved reporting clarity with consistent dashboards",
-      "Streamlined campaign tracking for faster insights",
-      "Enabled better decisions through measurable KPIs",
+    outcomes: [
+      "Connected reach, engagement, and follower metrics directly to content planning cycles",
+      "Standardized SMO practices across YouTube and Instagram uploads",
     ],
-    skills: ["Performance Analytics", "Reporting", "Brand Communication"],
-    tools: ["Google Sheets", "Meta Insights", "Looker Studio"],
+    platforms: ["Instagram", "YouTube"],
+    tools: ["Meta Business Suite", "SMO Workflows", "Performance Tracking"],
     caseStudyHref: "/case-studies/xane-funds",
+    highlight: { label: "Focus", value: "SMO & KPIs", note: "Reach, engagement, growth" },
   },
   {
-    company: "The Trading Femme",
-    role: "Digital Content Creator",
-    duration: "2023 — 2024",
-    location: "India · Remote",
+    company: "Decoders Entity",
+    role: "Social Media Manager",
+    duration: "Apr 2025–May 2026",
+    location: "Jaipur, India · Remote",
+    industry: "Technology & Digital Services",
     summary:
-      "Created short-form content designed for community momentum and fast iteration based on performance signals.",
+      "Owned end-to-end social media strategy, content calendars, and high-frequency short-form video production across Instagram and LinkedIn.",
     responsibilities: [
-      "Short-form video creation and editing",
-      "Content series ideation and execution",
-      "Community-led topic selection",
-      "Optimization via retention and engagement signals",
+      "Managed social media strategy and publishing calendars across Instagram and LinkedIn",
+      "Produced and edited 50+ videos and reels per month using CapCut and VN",
+      "Executed content campaigns aligned with brand positioning alongside design and marketing teammates",
     ],
-    achievements: [
-      "Created content series designed for community-driven engagement",
-      "Optimized hooks + edits for short-form retention",
-      "Built a feedback loop to refine topics and formats",
+    outcomes: [
+      "Maintained a monthly production pace of 50+ short-form videos and reels",
+      "180% follower growth (résumé-reported outcome tied to this role)",
+      "200% engagement growth (résumé-reported outcome tied to this role)",
     ],
-    skills: ["Reels", "Storytelling", "Community", "Video Editing"],
-    tools: ["CapCut", "VN", "Canva"],
-    caseStudyHref: "/case-studies/the-trading-femme",
-    highlight: { label: "Campaign Growth", value: "300%" },
+    platforms: ["Instagram", "LinkedIn"],
+    tools: ["CapCut", "VN", "Canva", "Meta Business Suite"],
+    caseStudyHref: "/case-studies/decoder-entity",
+    highlight: {
+      label: "Video Output",
+      value: "50+ / mo",
+      note: "180% follower & 200% engagement growth (résumé-reported)",
+    },
   },
 ];

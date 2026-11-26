@@ -1,11 +1,8 @@
 export const resume = {
-  lastUpdated: "2026-08-07",
-  atsFriendly: true,
+  pdfLastUpdated: "2026-09-16",
+  profileUpdated: "Sep 2026",
   summary:
-    "Results-driven Social Media Manager focused on growth systems: strategy, creative, short-form video, and performance reporting.",
-  sections: [
-    { title: "Summary", items: ["Social Media Manager · Content Strategist · Video Editor"] },
-    { title: "Skills", items: ["Content strategy", "Short-form video", "Analytics", "Brand storytelling"] },
-    { title: "Tools", items: ["CapCut", "VN", "Canva", "Meta Insights", "Google Sheets"] },
-  ],
+    "Social Media Manager with around 2 years of practical experience across content strategy, short-form video editing, and performance reporting across fintech and media. Experienced in managing content calendars, producing 50–60+ monthly assets, applying SMO, and tracking reach, engagement, and follower growth across Instagram, YouTube, and LinkedIn.",
+  toolReadinessNote:
+    "Production tools: Canva, CapCut, VN, Photoshop (plus actively building Adobe Premiere Pro skills). Digital marketing tools: working familiarity and actively building hands-on proficiency in Meta Business Suite, Meta Ads, and Google Ads alongside organic social execution.",
 } as const;

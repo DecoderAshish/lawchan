@@ -3,81 +3,81 @@ import {
   Calendar,
   Clapperboard,
   Compass,
-  MessagesSquare,
   PenTool,
   Sparkles,
-  Target,
 } from "lucide-react";
 
 export const services = {
   hero: {
-    title: "Services",
-    subtitle: "Helping brands build meaningful digital presence.",
+    eyebrow: "Capabilities",
+    title: "How I Support Social & Content Teams",
+    subtitle:
+      "Practical social media management, content calendar execution, short-form video editing, and performance reporting across Instagram, YouTube, and LinkedIn.",
   },
-  bento: [
+  capabilities: [
     {
       title: "Social Media Management",
       icon: Sparkles,
-      description: "Consistent publishing + brand voice across channels.",
-      deliverables: ["Content calendar", "Posting cadence", "Community replies"],
+      description:
+        "Day-to-day channel ownership covering publishing cadence, brand voice consistency, and cross-team coordination.",
+      deliverables: ["Channel management", "Consistent posting cadence", "Brand messaging alignment"],
     },
     {
-      title: "Content Strategy",
-      icon: Target,
-      description: "Pillars, formats, and hooks designed for growth.",
-      deliverables: ["Content pillars", "Series formats", "Hook library"],
-    },
-    {
-      title: "Video Editing",
-      icon: Clapperboard,
-      description: "Short-form edits optimized for retention and clarity.",
-      deliverables: ["Reels/Shorts edits", "Captions", "Template system"],
-    },
-    {
-      title: "Creative Direction",
-      icon: Compass,
-      description: "A visual system that makes the brand instantly recognizable.",
-      deliverables: ["Design system", "Templates", "Creative briefs"],
-    },
-    {
-      title: "Performance Reporting",
-      icon: BarChart3,
-      description: "Insights-led reporting with clear action items.",
-      deliverables: ["Weekly dashboards", "Insights", "Next-week plan"],
-    },
-    {
-      title: "Community Management",
-      icon: MessagesSquare,
-      description: "Engagement that feels human and protects the brand voice.",
-      deliverables: ["Reply system", "Tone guide", "Escalation flow"],
-    },
-    {
-      title: "Personal Branding",
-      icon: PenTool,
-      description: "Positioning and content that builds trust fast.",
-      deliverables: ["Positioning", "Content plan", "Profile optimization"],
-    },
-    {
-      title: "Content Calendar",
+      title: "Content Calendars & Strategy",
       icon: Calendar,
-      description: "Structure that makes output predictable and consistent.",
-      deliverables: ["Monthly calendar", "Batching plan", "Publishing rhythm"],
+      description:
+        "Structured weekly and monthly calendars tailored to Instagram, YouTube, and LinkedIn campaign goals.",
+      deliverables: ["Editorial calendars", "Campaign brief translation", "Platform-fit formats"],
+    },
+    {
+      title: "Short-Form Video Editing",
+      icon: Clapperboard,
+      description:
+        "High-volume Reels and Shorts production using CapCut and VN, supported by growing proficiency in Adobe Premiere Pro.",
+      deliverables: ["50–60+ asset/mo workflows", "Hooks & pacing edits", "Captions & motion cuts"],
+    },
+    {
+      title: "Graphic & Campaign Assets",
+      icon: PenTool,
+      description:
+        "Social graphics, carousels, and campaign visuals built in Canva and Photoshop to match brand guidelines.",
+      deliverables: ["Campaign graphics", "Carousel layouts", "Reusable visual templates"],
+    },
+    {
+      title: "Social Media Optimization (SMO)",
+      icon: Compass,
+      description:
+        "Applying SMO and SEO foundations to improve content discoverability across YouTube and Instagram.",
+      deliverables: ["Discoverability optimization", "Channel hygiene", "Keyword-aware metadata"],
+    },
+    {
+      title: "Performance Tracking & Reporting",
+      icon: BarChart3,
+      description:
+        "Tracking reach, engagement, and follower growth to inform what content formats and topics ship next.",
+      deliverables: ["Reach & engagement tracking", "Follower growth logs", "Actionable iteration notes"],
     },
   ],
-  process: [
-    { title: "Discover", description: "Understand goals, audience, and constraints." },
-    { title: "Research", description: "Study competitors, formats, and signals." },
-    { title: "Strategy", description: "Define pillars, hooks, cadence, and KPIs." },
-    { title: "Creation", description: "Ship content with speed and consistency." },
-    { title: "Optimization", description: "Iterate using performance insights." },
-    { title: "Growth", description: "Double down on what works and scale." },
-  ],
-  why: [
-    { title: "Creative thinking", description: "Strong hooks and storytelling." },
-    { title: "Data driven", description: "Decisions backed by metrics." },
-    { title: "Consistency", description: "Systems that keep output steady." },
-    { title: "Communication", description: "Clear updates and reporting." },
-    { title: "Fast delivery", description: "Batching + templates for speed." },
-    { title: "Brand focus", description: "A cohesive identity across content." },
+  workflow: [
+    {
+      title: "Align on briefs",
+      description: "Clarify campaign priorities, brand voice, and target platforms.",
+    },
+    {
+      title: "Build the calendar",
+      description: "Map short-form video, graphic, and campaign slots ahead of publish dates.",
+    },
+    {
+      title: "Produce & edit",
+      description: "Create graphics in Canva/Photoshop and edit Reels/Shorts in CapCut and VN.",
+    },
+    {
+      title: "Optimize & publish",
+      description: "Apply SMO best practices for discoverability across Instagram, YouTube, and LinkedIn.",
+    },
+    {
+      title: "Review metrics",
+      description: "Track reach, engagement, and follower growth to guide the next cycle.",
+    },
   ],
 } as const;

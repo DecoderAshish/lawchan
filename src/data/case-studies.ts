@@ -1,169 +1,158 @@
+export type CaseStudyResult = {
+  label: string;
+  value: string;
+  sourceNote?: string;
+};
+
 export type CaseStudy = {
   slug: string;
   brand: string;
   tagline: string;
   role: string;
   duration: string;
+  location: string;
   industry: string;
+  platforms: string[];
+  tools: string[];
   summary: string;
-  objective: string;
-  challenge: string;
-  strategy: string[];
-  execution: string[];
-  highlights: string[];
-  metrics: { label: string; value: string }[];
-  results: { label: string; value: string; delta?: string }[];
-  lessons: string[];
-  gallery: { label: string; items: number }[];
+  teamNeeded: string;
+  whatOwned: string[];
+  whatDelivered: string[];
+  evidence: CaseStudyResult[];
+  evidenceNote: string;
 };
 
 export const caseStudies: CaseStudy[] = [
   {
-    slug: "decoder-entity",
-    brand: "Decoder Entity",
-    tagline: "Founder-led storytelling with performance discipline.",
-    role: "Social Media Manager",
-    duration: "2024 — Present",
-    industry: "Startup / Services",
+    slug: "the-trading-femme",
+    brand: "The Trading Femme",
+    tagline: "Sustaining 60+ monthly content assets across Instagram and YouTube.",
+    role: "Digital Content Creator",
+    duration: "Jun 2026–Sep 2026",
+    location: "Ranchi, Jharkhand, India · Remote",
+    industry: "Fintech / Trading Education",
+    platforms: ["Instagram", "YouTube"],
+    tools: ["CapCut", "VN", "Canva", "Photoshop"],
     summary:
-      "Content systems that translate services into trust: strategy, visual language, reels cadence, and reporting that drove consistent inbound interest.",
-    objective:
-      "Build a consistent presence that clearly communicates offers, builds authority, and converts attention into inbound leads.",
-    challenge:
-      "Inconsistent content output and unclear messaging made it hard for new visitors to understand the value quickly.",
-    strategy: [
-      "Define pillars: authority, proof, behind-the-scenes, and offer clarity",
-      "Build reusable templates for carousels and reels",
-      "Create a weekly cadence and reporting loop",
+      "Built content calendars and produced 60+ short-form video, graphic, and campaign assets per month across Instagram and YouTube in coordination with marketing.",
+    teamNeeded:
+      "The marketing team needed a steady, reliable supply of short-form videos, visual graphics, and campaign assets aligned with brand voice and active promotional briefs across Instagram and YouTube.",
+    whatOwned: [
+      "Building and maintaining Instagram and YouTube content calendars",
+      "End-to-end production of short-form videos, social graphics, and campaign assets",
+      "Translating campaign briefs from the marketing team into platform-ready visual and video deliverables",
     ],
-    execution: [
-      "Plan: weekly content calendar + hook library",
-      "Produce: batch creation for speed and consistency",
-      "Publish: optimize timing and captions for saves/shares",
-      "Review: weekly insights and iteration",
+    whatDelivered: [
+      "60+ content assets per month spanning Reels, Shorts, static graphics, and campaign visuals",
+      "Consistent publishing calendars aligned with the brand’s voice and campaign schedule",
+      "Cross-format visual assets tailored for both Instagram feeds/Reels and YouTube Shorts",
     ],
-    highlights: [
-      "Built a repeatable weekly content cadence",
-      "Improved clarity of offers with story-first posts",
-      "Created short-form video templates for speed and consistency",
+    evidence: [
+      {
+        label: "Monthly Production Volume",
+        value: "60+ assets/mo",
+        sourceNote: "Short-form videos, graphics, and campaign assets",
+      },
+      {
+        label: "Primary Channels",
+        value: "Instagram & YouTube",
+        sourceNote: "Calendar planning and content publishing",
+      },
+      {
+        label: "Campaign Workflow",
+        value: "Brief-to-Publish",
+        sourceNote: "Direct collaboration with marketing team",
+      },
     ],
-    metrics: [
-      { label: "Content Cadence", value: "4–6 posts/week" },
-      { label: "Short-form", value: "8–12 reels/month" },
-      { label: "Reporting", value: "Weekly insights" },
-    ],
-    results: [
-      { label: "Follower growth", value: "180%", delta: "+steady monthly" },
-      { label: "Creative output", value: "60+/month" },
-      { label: "Brand clarity", value: "Improved offer narrative" },
-    ],
-    lessons: [
-      "Templates create consistency without killing creativity",
-      "Clear offers outperform vague aesthetics",
-      "Weekly reporting makes growth feel predictable",
-    ],
-    gallery: [
-      { label: "Instagram Posts", items: 6 },
-      { label: "Carousels", items: 4 },
-      { label: "Reels", items: 6 },
-    ],
+    evidenceNote:
+      "Production volume is used as the primary verified result here. Overlapping percentage ranges across reach, engagement, views, and followers noted on earlier drafts are withheld without confirmed baselines and measurement windows.",
   },
   {
     slug: "xane-funds",
     brand: "Xane Funds",
-    tagline: "Finance content built on trust + clarity.",
+    tagline: "Connecting performance metrics, brand messaging, and SMO across channels.",
     role: "Digital Operations Executive",
-    duration: "2023 — 2024",
-    industry: "Finance",
+    duration: "May 2026–Sep 2026",
+    location: "Ranchi, Jharkhand, India · Hybrid",
+    industry: "Fintech / Proprietary Trading",
+    platforms: ["Instagram", "YouTube"],
+    tools: ["Meta Business Suite", "SMO Workflows", "Performance Tracking"],
     summary:
-      "Positioned the brand with authority-led content, simplified complex topics into high-retention posts, and tracked growth with a consistent reporting rhythm.",
-    objective:
-      "Improve campaign tracking and reporting clarity to support better decisions and more reliable performance learning.",
-    challenge:
-      "Without clean tracking and consistent insights, it was hard to identify what worked and scale outcomes.",
-    strategy: [
-      "Define KPI structure and reporting cadence",
-      "Standardize dashboards and campaign tracking",
-      "Align messaging with trust-building content themes",
+      "Tracked reach, engagement, and follower growth to inform content and campaign decisions while supporting brand communications and SMO across Instagram and YouTube.",
+    teamNeeded:
+      "The team needed structured day-to-day performance tracking, consistent brand messaging across digital touchpoints, and stronger content discoverability on Instagram and YouTube.",
+    whatOwned: [
+      "Tracking and reporting social performance indicators including reach, engagement, and follower growth",
+      "Supporting strategic communication initiatives to maintain brand tone and messaging consistency",
+      "Applying social media optimization (SMO) practices across Instagram and YouTube",
     ],
-    execution: [
-      "Set up tracking: dashboards, sheets, recurring reports",
-      "Coordinate: stakeholders, tasks, delivery timelines",
-      "Review: insights + recommendations each cycle",
+    whatDelivered: [
+      "Regular performance tracking across reach, engagement, and follower growth to inform upcoming content and campaign choices",
+      "Consistent brand communications support aligned with company positioning",
+      "SMO execution across YouTube and Instagram to improve content discoverability",
     ],
-    highlights: [
-      "Mapped content to trust-building milestones",
-      "Designed a visual system for finance readability",
-      "Iterated using engagement + retention signals",
+    evidence: [
+      {
+        label: "Tracked KPIs",
+        value: "Reach, Engagement & Followers",
+        sourceNote: "Used to guide content and campaign decisions",
+      },
+      {
+        label: "Optimization Scope",
+        value: "Instagram & YouTube SMO",
+        sourceNote: "Discoverability and channel consistency",
+      },
+      {
+        label: "Work Mode",
+        value: "Hybrid Operations",
+        sourceNote: "Ranchi, Jharkhand, India (May 2026–Sep 2026)",
+      },
     ],
-    metrics: [
-      { label: "Content Themes", value: "Authority, education" },
-      { label: "Audience", value: "Finance-focused" },
-      { label: "Outputs", value: "Posts + reels" },
-    ],
-    results: [
-      { label: "Reporting clarity", value: "Improved KPI visibility" },
-      { label: "Execution speed", value: "Faster decision cycles" },
-      { label: "Tracking", value: "Consistent campaign logs" },
-    ],
-    lessons: [
-      "Finance audiences reward clarity and consistency",
-      "Dashboards reduce debate and speed up action",
-      "Better tracking unlocks better creative decisions",
-    ],
-    gallery: [
-      { label: "Posts", items: 6 },
-      { label: "Stories", items: 4 },
-      { label: "Reporting", items: 3 },
-    ],
+    evidenceNote:
+      "Focused on verified operational responsibilities—metric tracking, brand communications support, and SMO—without publishing unverified numeric lift percentages.",
   },
   {
-    slug: "the-trading-femme",
-    brand: "The Trading Femme",
-    tagline: "Community-first content that scales reach.",
-    role: "Digital Content Creator",
-    duration: "2023 — 2024",
-    industry: "Education / Community",
+    slug: "decoder-entity",
+    brand: "Decoders Entity",
+    tagline: "High-cadence short-form video production and strategy across Instagram and LinkedIn.",
+    role: "Social Media Manager",
+    duration: "Apr 2025–May 2026",
+    location: "Jaipur, India · Remote",
+    industry: "Technology & Digital Services",
+    platforms: ["Instagram", "LinkedIn"],
+    tools: ["CapCut", "VN", "Canva", "Meta Business Suite"],
     summary:
-      "Growth storytelling designed for community and momentum: short-form video, insights-led posts, and a consistent brand voice across channels.",
-    objective:
-      "Grow engagement and community momentum through short-form storytelling, recurring series, and retention-led edits.",
-    challenge:
-      "Content needed to be consistent, fast to produce, and optimized for retention without losing authenticity.",
-    strategy: [
-      "Design recurring series formats (hooks, structure, CTA)",
-      "Batch production and templated edits for speed",
-      "Use retention signals to refine pacing and structure",
+      "Managed social strategy and content calendars across Instagram and LinkedIn while producing and editing 50+ videos and reels per month using CapCut and VN.",
+    teamNeeded:
+      "Decoders Entity needed dedicated social media management across Instagram and LinkedIn, pairing structured content calendars and brand-aligned campaigns with frequent short-form video output.",
+    whatOwned: [
+      "End-to-end social media strategy and content calendars across Instagram and LinkedIn",
+      "Producing and editing 50+ short-form videos and reels per month in CapCut and VN",
+      "Coordinating brand-aligned content campaigns alongside design and marketing teammates",
     ],
-    execution: [
-      "Plan weekly topics using community feedback",
-      "Edit for retention: hooks, cuts, captions, pacing",
-      "Publish and iterate using performance signals",
+    whatDelivered: [
+      "50+ edited videos and reels per month tailored for social feeds",
+      "Structured content calendars across both consumer-facing (Instagram) and B2B (LinkedIn) channels",
+      "Campaign coordination connecting visual design, messaging, and publishing timelines",
     ],
-    highlights: [
-      "Built recurring content series",
-      "Optimized hooks + retention for reels",
-      "Created a community feedback loop",
+    evidence: [
+      {
+        label: "Monthly Video Output",
+        value: "50+ videos/reels",
+        sourceNote: "Edited monthly using CapCut and VN",
+      },
+      {
+        label: "Follower Growth",
+        value: "180%",
+        sourceNote: "Résumé-reported outcome tied to this role (platform/baseline unspecified)",
+      },
+      {
+        label: "Engagement Growth",
+        value: "200%",
+        sourceNote: "Résumé-reported outcome tied to this role (platform/baseline unspecified)",
+      },
     ],
-    metrics: [
-      { label: "Series", value: "Recurring formats" },
-      { label: "Video", value: "Retention-led edits" },
-      { label: "Community", value: "Feedback-driven" },
-    ],
-    results: [
-      { label: "Campaign growth", value: "300%" },
-      { label: "Engagement", value: "Higher retention signals" },
-      { label: "Consistency", value: "Repeatable weekly output" },
-    ],
-    lessons: [
-      "Recurring series make growth compounding",
-      "Strong hooks beat perfect aesthetics",
-      "Community insights reduce guesswork",
-    ],
-    gallery: [
-      { label: "Reels", items: 8 },
-      { label: "Shorts", items: 6 },
-      { label: "Carousels", items: 4 },
-    ],
+    evidenceNote:
+      "The 180% follower growth and 200% engagement growth figures are kept separate as résumé-reported outcomes for the Decoders Entity role; exact platform breakdown, starting baseline, and measurement window are not specified in source documents.",
   },
 ];

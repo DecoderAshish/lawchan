@@ -20,33 +20,28 @@ export function Reveal({
   delay?: number;
 }) {
   const ref = useRef<HTMLDivElement | null>(null);
-  const isInView = useInView(ref, { margin: "-10% 0px -10% 0px", once: true });
+  const isInView = useInView(ref, { margin: "-8% 0px -8% 0px", once: true });
   const reduceMotion = useReducedMotion();
 
-  const variants = {
-    fade: { opacity: 0 },
-    up: { opacity: 0, y: 22 },
-    down: { opacity: 0, y: -22 },
-    scale: { opacity: 0, scale: 0.96 },
-    blur: { opacity: 0, y: 18, filter: "blur(10px)" },
-  } as const;
+  if (reduceMotion) {
+    return <div className={cn(className)}>{children}</div>;
+  }
 
-  const visible =
-    variant === "blur"
-      ? { opacity: 1, y: 0, filter: "blur(0px)" }
-      : { opacity: 1, y: 0, scale: 1 };
+  const variants = {
+    fade: { opacity: 0.92 },
+    up: { opacity: 0.92, y: 14 },
+    down: { opacity: 0.92, y: -14 },
+    scale: { opacity: 0.92, scale: 0.98 },
+    blur: { opacity: 0.92, y: 12 },
+  } as const;
 
   return (
     <motion.div
       ref={ref}
       className={cn(className)}
       initial={variants[variant]}
-      animate={isInView ? visible : undefined}
-      transition={
-        reduceMotion
-          ? { duration: 0 }
-          : { duration: 0.72, ease: [0.21, 0.47, 0.12, 0.99], delay }
-      }
+      animate={isInView ? { opacity: 1, y: 0, scale: 1 } : undefined}
+      transition={{ duration: 0.45, ease: [0.21, 0.47, 0.12, 0.99], delay }}
     >
       {children}
     </motion.div>

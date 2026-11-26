@@ -1,74 +1,55 @@
+const configuredSiteUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim().replace(/\/+$/, "");
+
 export const seo = {
-  siteUrl: "https://lawchan.in",
+  siteUrl: configuredSiteUrl || "https://lawchan.vercel.app",
+  siteName: "Lawchan Prakash Karmali",
+  isPreview: process.env.VERCEL_ENV === "preview",
   locale: "en_IN",
-  keywords: [
-    "Social Media Manager",
-    "Content Strategist",
-    "Digital Marketing",
-    "Brand Growth",
-    "Instagram Marketing",
-    "LinkedIn Marketing",
-    "YouTube Marketing",
-    "Content Creator",
-    "Content Marketing",
-    "Video Editor",
-    "SEO",
-    "SMO",
-    "Performance Marketing",
-    "Organic Growth",
-    "Social Media Analytics",
-    "Community Management",
-    "Reels",
-    "Shorts",
-    "Creative Strategy",
-    "Personal Branding",
-  ],
   pages: {
     "/": {
-      title: "Lawchan Prakash Karmali | Social Media Manager | Content Strategist",
+      title: "Lawchan Prakash Karmali | Social Media Manager",
       description:
-        "Lawchan Prakash Karmali is a results-driven Social Media Manager, Content Strategist, and Video Editor focused on brand growth through storytelling, short-form video, and analytics.",
+        "Portfolio of Lawchan Prakash Karmali, a social media manager focused on Instagram and YouTube content strategy, short-form video, and performance reporting.",
     },
     "/about": {
       title: "About | Lawchan Prakash Karmali",
       description:
-        "Learn how Lawchan thinks about storytelling, consistency, analytics, and growth-first social media systems.",
+        "Profile, education, and content workflow of Lawchan Prakash Karmali, a Social Media Manager based in Ranchi, Jharkhand, India.",
     },
     "/experience": {
-      title: "Professional Experience | Lawchan Prakash Karmali",
+      title: "Work Experience | Lawchan Prakash Karmali",
       description:
-        "Professional experience focused on measurable social media growth, content strategy, short-form video, and performance reporting.",
+        "Work history across The Trading Femme, Xane Funds, and Decoders Entity covering content calendars, short-form video production, SMO, and performance reporting.",
     },
     "/case-studies": {
-      title: "Case Studies | Social Media Growth Campaigns",
+      title: "Case Studies | Lawchan Prakash Karmali",
       description:
-        "Real case studies showcasing strategy, execution, and outcomes across social media growth, content marketing, and analytics.",
+        "Selected social media and content case studies detailing team needs, ownership, deliverables, and reported outcomes across fintech and media.",
     },
     "/portfolio": {
-      title: "Creative Portfolio | Lawchan Prakash Karmali",
+      title: "Portfolio & Deliverables | Lawchan Prakash Karmali",
       description:
-        "A curated portfolio of campaigns, short-form videos, graphics, reporting systems, and creative strategy work.",
+        "Curated overview of short-form video production, content calendars, graphic systems, and performance reporting workflows.",
     },
     "/services": {
-      title: "Social Media & Content Marketing Services",
+      title: "Capabilities & Services | Lawchan Prakash Karmali",
       description:
-        "Professional services for social media management, content strategy, video editing, creative direction, and performance reporting.",
+        "Social media management, content strategy, short-form video editing, brand messaging, SMO, and performance reporting capabilities.",
     },
     "/resume": {
-      title: "Resume | Lawchan Prakash Karmali",
+      title: "Résumé | Lawchan Prakash Karmali",
       description:
-        "Download Lawchan’s ATS-friendly resume and view a recruiter-ready preview.",
+        "View Lawchan Prakash Karmali’s work history, skills by category, education, and download the résumé PDF.",
     },
     "/contact": {
       title: "Contact | Lawchan Prakash Karmali",
       description:
-        "Connect with Lawchan for full-time roles, freelance projects, and collaborations in social media growth and content strategy.",
+        "Reach Lawchan Prakash Karmali for Social Media Manager roles and collaborations via email, LinkedIn, or WhatsApp.",
     },
     "/privacy": {
       title: "Privacy Policy | Lawchan Prakash Karmali",
       description:
-        "A simple privacy policy for the lawchan.in portfolio website.",
+        "Privacy policy for Lawchan Prakash Karmali’s portfolio website at lawchan.vercel.app.",
     },
   },
 } as const;
-

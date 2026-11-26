@@ -1,92 +1,59 @@
-import {
-  BarChart3,
-  Brush,
-  Compass,
-  Layers,
-  Sparkles,
-  TrendingUp,
-} from "lucide-react";
-
 export const about = {
   hero: {
-    title: "Building brands isn’t just about posting content.",
+    eyebrow: "Profile",
+    title: "Lawchan Prakash Karmali",
     subtitle:
-      "It’s about understanding people, storytelling, creativity, and consistent execution.",
+      "Social Media Manager based in Ranchi, Jharkhand, India with around 2 years of practical experience across fintech and media teams.",
     highlight:
-      "I treat social media like a growth system: strategy → creative → iteration → results.",
+      "My day-to-day workflow connects content planning, short-form video production, and post-publish performance review across Instagram, YouTube, and LinkedIn.",
   },
-  story: {
-    title: "Who am I?",
-    points: [
-      "A creative who thinks like an analyst.",
-      "A strategist who ships consistently.",
-      "A video editor who understands hooks, pacing, and retention.",
-      "A communicator who keeps stakeholders aligned with clear reporting.",
-    ],
-  },
+  highlights: [
+    { label: "Location", value: "Ranchi, Jharkhand, India" },
+    { label: "Education", value: "B.Sc. in Mathematics (2024), Ramgarh College" },
+    { label: "Languages", value: "Hindi (Native) · English (C2)" },
+    { label: "Primary Platforms", value: "Instagram, YouTube & LinkedIn" },
+  ],
+  approach: [
+    {
+      step: "01",
+      title: "Plan around audience & briefs",
+      description:
+        "Structure weekly and monthly content calendars aligned with brand voice, campaign briefs, and platform formats.",
+    },
+    {
+      step: "02",
+      title: "Produce consistent short-form & graphics",
+      description:
+        "Edit Reels and Shorts in CapCut and VN and design campaign graphics in Canva and Photoshop to maintain reliable publishing output.",
+    },
+    {
+      step: "03",
+      title: "Track signals & optimize discoverability",
+      description:
+        "Review reach, engagement, and follower growth alongside social media optimization (SMO) to guide what ships next.",
+    },
+  ],
   timeline: [
     {
-      year: "2024",
-      role: "Social Media Manager",
-      company: "Decoder Entity",
-      note: "Built repeatable content systems and weekly performance reporting.",
-    },
-    {
-      year: "2024",
+      period: "Jun 2026–Sep 2026",
       role: "Digital Content Creator",
       company: "The Trading Femme",
-      note: "Short-form video + community momentum through recurring series.",
+      note: "Produced 60+ content assets per month across short-form video, graphics, and campaign assets while managing Instagram and YouTube calendars.",
+      href: "/case-studies/the-trading-femme",
     },
     {
-      year: "2023",
+      period: "May 2026–Sep 2026",
       role: "Digital Operations Executive",
       company: "Xane Funds",
-      note: "Performance analytics, tracking, and brand communication workflows.",
-    },
-  ],
-  beliefs: [
-    {
-      title: "Creativity",
-      icon: Sparkles,
-      description: "Attention is earned. Creative is the lever.",
+      note: "Tracked reach, engagement, and follower growth, supported brand communications, and applied SMO across Instagram and YouTube.",
+      href: "/case-studies/xane-funds",
     },
     {
-      title: "Consistency",
-      icon: Layers,
-      description: "Momentum is a habit — systems make it sustainable.",
+      period: "Apr 2025–May 2026",
+      role: "Social Media Manager",
+      company: "Decoders Entity",
+      note: "Led social strategy and calendars for Instagram and LinkedIn while editing 50+ videos/reels per month in CapCut and VN.",
+      href: "/case-studies/decoder-entity",
     },
-    {
-      title: "Analytics",
-      icon: BarChart3,
-      description: "Good content is measured, then improved.",
-    },
-    {
-      title: "Storytelling",
-      icon: Brush,
-      description: "People remember narratives, not metrics.",
-    },
-    {
-      title: "Growth",
-      icon: TrendingUp,
-      description: "Every week should move the needle somewhere.",
-    },
-    {
-      title: "Branding",
-      icon: Compass,
-      description: "Clarity builds trust. Trust drives conversion.",
-    },
-  ],
-  philosophy: {
-    quote:
-      "My job is to turn content into trust — and trust into measurable growth.",
-    explanation:
-      "I ship fast, test assumptions, and report clearly. The goal is simple: build a brand people recognize, believe, and choose.",
-  },
-  funFacts: [
-    { value: 60, suffix: "+", label: "Content Pieces Monthly" },
-    { value: 3, suffix: "+", label: "Brands Worked With" },
-    { value: 100, suffix: "+", label: "Creative Assets" },
-    { value: 180, suffix: "%", label: "Follower Growth" },
-    { value: 300, suffix: "%", label: "Engagement Growth" },
   ],
 } as const;

@@ -1,10 +1,11 @@
 import type { MetadataRoute } from "next";
 
 import { seo } from "@/data/seo";
+import { site } from "@/data/site";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Lawchan Prakash Karmali",
+    name: `${site.name} — ${site.title}`,
     short_name: "Lawchan",
     description: seo.pages["/"].description,
     start_url: "/",
@@ -17,4 +18,3 @@ export default function manifest(): MetadataRoute.Manifest {
     ],
   };
 }
-
